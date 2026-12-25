@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG Projeto de Lei: é constitucional?</title>
+<meta name="description" content="Anexe um Projeto de Lei em PDF e veja indícios de inconstitucionalidade com fundamento na Constituição.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+<body>
+<header class="topo">
+  <img class="topo-img" src="{{ url_for('static', filename='img/cabecalho.png') }}" width="576" height="212"
+       alt="Qualidade, Agilidade, Simplicidade e diploma de Ciência de Dados de Pedro Paulo Ribeiro">
+  <div class="topo-centro">
+    <h1><span aria-hidden="true">⚖️</span> RAG Projeto de Lei: é constitucional?</h1>
+    <nav class="contatos" aria-label="Meus contatos">
+      <strong>📞 Meus Contatos</strong>
+      <a href="https://www.inforpop.com" target="_blank" rel="noopener"><i>🌐</i> <span>www.inforpop.com</span></a>
+      <a href="https://wa.me/5521999618643" target="_blank" rel="noopener"><i>📱</i> <span>55 21 99961-8643</span></a>
+      <a href="mailto:inforpop@hotmail.com"><i>✉️</i> <span>inforpop@hotmail.com</span></a>
+      <a href="https://www.linkedin.com/in/pedro-paulo-ribeiro-pcd-1451498/" target="_blank" rel="noopener"><i>🔗</i> <span>Pedro Paulo Ribeiro</span></a>
+    </nav>
+  </div>
+  <button class="pix" id="abrir-pix" type="button" aria-label="Contribuição Voluntária: ampliar QR Code Pix de 100 reais">
+    <b>💛 Contribuição Voluntária</b>
+    <span class="qr">{{ pix_svg }}</span>
+    <small>Pix R$ 100,00</small>
+  </button>
+</header>
+
+<dialog id="janela-pix" aria-labelledby="pix-titulo">
+  <h2 id="pix-titulo">💛 Contribuição Voluntária</h2>
+  <div class="qr-grande">{{ pix_svg }}</div>
+  <p><strong>R$ 100,00</strong><br>Chave Pix: inforpop@hotmail.com</p>
+  <textarea id="pix-codigo" readonly rows="3" aria-label="Pix copia e cola">{{ pix_codigo }}</textarea>
+  <div class="linha">
+    <button class="botao" id="copiar-pix" type="button">📋 Copiar código Pix</button>
+    <button class="botao claro" id="fechar-pix" type="button">Fechar</button>
+  </div>
+</dialog>
+
+<main>
+  <section class="cartao envio" aria-labelledby="t-envio">
+    <h2 id="t-envio">📎 Anexar Projeto de Lei</h2>
+    <form id="formulario">
+      <label class="solta" id="solta">
+        <input type="file" name="pdf" id="pdf" accept="application/pdf,.pdf">
+        <span class="solta-icone" aria-hidden="true">📄</span>
+        <span id="nome-arquivo"><strong>Escolha o PDF</strong> ou arraste até aqui</span>
+        <small>Até 15 MB, com texto selecionável</small>
+      </label>
+      <div class="opcoes">
+        <label>🏛️ Esfera
+          <select name="esfera"><option value="">Detectar no PDF</option><option value="federal">Federal</option>
+            <option value="estadual">Estadual</option><option value="municipal">Municipal</option></select></label>
+        <label>✍️ Iniciativa
+          <select name="iniciativa"><option value="">Detectar no PDF</option><option value="parlamentar">Parlamentar</option>
+            <option value="executivo">Poder Executivo</option></select></label>
+        {% if ia %}<label class="marcar"><input type="checkbox" name="ia" value="1"> 🤖 Parecer com Claude (envia o texto do projeto à Anthropic)</label>{% endif %}
+        <button class="botao" id="analisar" type="submit">🔍 Analisar projeto</button>
+      </div>
+    </form>
+    <p class="exemplos">🧪 Testar com projeto fictício:
+      {% for arq, nome in exemplos.items() %}<button type="button" class="elo" data-exemplo="{{ url_for('exemplo', nome=arq) }}">{{ nome }}</button>{% endfor %}
+    </p>
+    <p id="mensagem" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="veredito" class="veredito" hidden aria-live="polite"></section>
+
+  <div class="abas" role="tablist" aria-label="Dashboard">
+    <button role="tab" id="aba-classica" aria-controls="painel-classica" aria-selected="true">💻 Computação Clássica</button>
+    <button role="tab" id="aba-quantica" aria-controls="painel-quantica" aria-selected="false" tabindex="-1">⚛️ Computação Quântica</button>
+  </div>
+  <section role="tabpanel" id="painel-classica" aria-labelledby="aba-classica">
+    <div class="cartao vazio"><h2>💻 Como a análise clássica funciona</h2>
+      <p>O sistema separa os artigos do projeto, busca na Constituição os dispositivos relacionados (TF-IDF) e aplica regras de
+      competência, iniciativa, lei complementar, tributos e direitos fundamentais. Anexe um PDF para ver o resultado.</p></div>
+  </section>
+  <section role="tabpanel" id="painel-quantica" aria-labelledby="aba-quantica" hidden>
+    <div class="cartao vazio"><h2>⚛️ Como a análise quântica funciona</h2>
+      <p>Cada artigo vira um estado de 6 qubits. Um SWAP test mede a fidelidade com os dispositivos da Constituição e a busca de
+      Grover amplifica os melhores. Tudo roda em simulador. Anexe um PDF para ver o resultado.</p></div>
+  </section>
+</main>
+<footer>
+  <p>⚠️ Triagem automática e preliminar. Não substitui parecer jurídico, a Comissão de Constituição e Justiça nem o STF.</p>
+  <p>📚 Base: {{ total }} dispositivos. {{ fonte }}. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Texto oficial no Planalto</a></p>
+</footer>
+<div id="dica" role="tooltip" hidden></div>
+<script src="{{ url_for('static', filename='js/painel.js') }}"></script>
+</body>
+</html>

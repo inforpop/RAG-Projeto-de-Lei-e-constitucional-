@@ -1,0 +1,149 @@
+# Base inicial do RAG: SÍNTESES (não é o texto literal) de dispositivos da Constituição de 1988.
+# Conferida quanto às Emendas Constitucionais 139 a 143, de 2026.
+# Formato: identificador | temas | síntese
+# Rode "python atualizar_constituicao.py" para usar o texto oficial completo do Planalto.
+art.1.caput | república federação estado democrático dignidade cidadania soberania livre iniciativa valores do trabalho | A República é um Estado Democrático de Direito fundado na soberania, na cidadania, na dignidade da pessoa humana, nos valores sociais do trabalho e da livre iniciativa e no pluralismo político.
+art.2.caput | separação dos poderes legislativo executivo judiciário independência harmonia regulamentar prazo | Legislativo, Executivo e Judiciário são poderes da União independentes e harmônicos entre si.
+art.3.caput | objetivos fundamentais igualdade discriminação pobreza desigualdades regionais preconceito raça sexo cor idade | São objetivos da República construir uma sociedade livre, justa e solidária, reduzir desigualdades e promover o bem de todos sem preconceito de origem, raça, sexo, cor, idade ou qualquer outra discriminação.
+art.5.caput | igualdade isonomia vida liberdade segurança propriedade discriminação | Todos são iguais perante a lei, sem distinção de qualquer natureza, garantida a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade.
+art.5.I | homens mulheres igualdade gênero sexo | Homens e mulheres são iguais em direitos e obrigações.
+art.5.II | legalidade obrigação lei | Ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei.
+art.5.III | tortura tratamento desumano degradante | Ninguém será submetido a tortura nem a tratamento desumano ou degradante.
+art.5.IV | manifestação do pensamento opinião anonimato liberdade de expressão | É livre a manifestação do pensamento, vedado o anonimato.
+art.5.VI | religião culto crença templo liturgia liberdade religiosa consciência | É inviolável a liberdade de consciência e de crença, assegurado o livre exercício dos cultos e a proteção aos locais de culto.
+art.5.VIII | convicção filosófica política religiosa privação de direitos | Ninguém perde direitos por motivo de crença ou convicção, salvo se a invocar para fugir de obrigação legal imposta a todos e recusar prestação alternativa.
+art.5.IX | censura licença imprensa arte ciência comunicação expressão | A expressão intelectual, artística, científica e de comunicação é livre, independentemente de censura ou licença.
+art.5.X | intimidade vida privada honra imagem câmeras reconhecimento facial dano moral | São invioláveis a intimidade, a vida privada, a honra e a imagem, com direito a indenização pelo dano decorrente da violação.
+art.5.XI | casa domicílio residência imóvel ingresso mandado fiscalização vistoria | A casa é inviolável: só se entra sem consentimento do morador em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial.
+art.5.XII | sigilo comunicações telefônicas dados correspondência interceptação quebra | É inviolável o sigilo da correspondência e das comunicações; a interceptação telefônica depende de ordem judicial, para investigação criminal ou instrução processual penal.
+art.5.XIII | profissão ofício trabalho exercício qualificação | É livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações que a lei estabelecer.
+art.5.XVI | reunião manifestação passeata protesto praça via pública autorização | Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, sem autorização, exigido apenas aviso prévio à autoridade.
+art.5.XVII | associação liberdade paramilitar | É plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar.
+art.5.XX | associação filiação compulsória obrigatória | Ninguém pode ser obrigado a associar-se ou a permanecer associado.
+art.5.XXII | propriedade imóvel direito | É garantido o direito de propriedade.
+art.5.XXIII | função social da propriedade | A propriedade atenderá à sua função social.
+art.5.XXIV | desapropriação indenização utilidade pública imóvel | A desapropriação por necessidade, utilidade pública ou interesse social exige indenização justa, prévia e em dinheiro, ressalvados os casos previstos na própria Constituição.
+art.5.XXXII | consumidor defesa | O Estado promoverá, na forma da lei, a defesa do consumidor.
+art.5.XXXIII | acesso à informação transparência órgãos públicos | Todos têm direito a receber dos órgãos públicos informações de interesse particular ou coletivo, ressalvado o sigilo imprescindível à segurança da sociedade e do Estado.
+art.5.XXXV | acesso à justiça apreciação judicial Poder Judiciário recurso ação | A lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito.
+art.5.XXXVI | direito adquirido ato jurídico perfeito coisa julgada retroatividade retroagir | A lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada.
+art.5.XXXVII | juízo tribunal de exceção | Não haverá juízo ou tribunal de exceção.
+art.5.XXXIX | crime pena anterioridade legalidade penal | Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.
+art.5.XL | lei penal retroatividade retroagir réu crime | A lei penal não retroagirá, salvo para beneficiar o réu.
+art.5.XLII | racismo crime inafiançável discriminação raça | A prática do racismo é crime inafiançável e imprescritível.
+art.5.XLV | pena pessoa do condenado sucessores | Nenhuma pena passará da pessoa do condenado, ressalvadas a reparação do dano e o perdimento de bens até o limite do patrimônio transferido.
+art.5.XLVI | individualização da pena privação de liberdade multa perda de bens | A lei regulará a individualização da pena e adotará, entre outras, privação de liberdade, perda de bens, multa, prestação social e suspensão de direitos.
+art.5.XLVI-A | organização criminosa facção milícia presídio segurança máxima expropriação EC 142 | Incluído pela EC 142/2026: a lei definirá regime mais gravoso para organizações criminosas de alta periculosidade, com presídio de segurança máxima, restrição de progressão e expropriação de bens ligados ao crime.
+art.5.XLVII | pena de morte prisão perpétua trabalhos forçados banimento penas cruéis | Não haverá pena de morte, salvo em guerra declarada, nem penas de caráter perpétuo, de trabalhos forçados, de banimento ou cruéis.
+art.5.XLIX | preso integridade física moral | É assegurado aos presos o respeito à integridade física e moral.
+art.5.LI | extradição brasileiro nato naturalizado | Nenhum brasileiro será extraditado, salvo o naturalizado nas hipóteses previstas na Constituição.
+art.5.LIV | devido processo legal liberdade bens | Ninguém será privado da liberdade ou de seus bens sem o devido processo legal.
+art.5.LV | contraditório ampla defesa processo administrativo multa penalidade | Aos litigantes e aos acusados, em processo judicial ou administrativo, são assegurados o contraditório e a ampla defesa.
+art.5.LVI | prova ilícita processo | São inadmissíveis, no processo, as provas obtidas por meios ilícitos.
+art.5.LVII | presunção de inocência trânsito em julgado condenação | Ninguém será considerado culpado até o trânsito em julgado da sentença penal condenatória.
+art.5.LXI | prisão flagrante ordem judicial | A prisão exige flagrante delito ou ordem escrita e fundamentada de autoridade judiciária, salvo casos militares.
+art.5.LXVII | prisão civil dívida devedor alimentos | Não haverá prisão civil por dívida, salvo a do devedor voluntário e inescusável de pensão alimentícia e a do depositário infiel.
+art.5.LXXIV | assistência jurídica gratuita defensoria | O Estado prestará assistência jurídica integral e gratuita a quem comprovar insuficiência de recursos.
+art.5.LXXVIII | duração razoável do processo | A todos é assegurada a razoável duração do processo judicial e administrativo.
+art.5.LXXIX | proteção de dados pessoais digital biometria | É assegurado o direito à proteção dos dados pessoais, inclusive nos meios digitais.
+art.6.caput | direitos sociais educação saúde alimentação trabalho moradia transporte lazer segurança previdência assistência | São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência, a proteção à maternidade e à infância e a assistência aos desamparados.
+art.7.caput | trabalhadores urbanos rurais direitos trabalhistas | O artigo reúne os direitos dos trabalhadores urbanos e rurais, além de outros que melhorem sua condição social.
+art.7.IV | salário mínimo vinculação indexação multa valor | O salário mínimo é nacional, fixado em lei, sendo vedada sua vinculação para qualquer fim.
+art.7.V | piso salarial proporcional | É direito do trabalhador piso salarial proporcional à extensão e à complexidade do trabalho.
+art.7.VIII | décimo terceiro salário gratificação natalina | É direito do trabalhador o décimo terceiro salário.
+art.7.XIII | jornada de trabalho horas semanais diárias compensação EC 141 | Na redação da EC 141/2026, a duração normal do trabalho não passa de 8 horas diárias e 40 semanais, com transição por 42 horas semanais; admite-se compensação e redução por negociação coletiva.
+art.7.XV | repouso semanal folga domingo descanso EC 141 | Na redação da EC 141/2026, são dois dias de repouso semanal remunerado, um deles preferencialmente aos domingos.
+art.7.XVII | férias anuais terço | É direito do trabalhador o gozo de férias anuais remuneradas com pelo menos um terço a mais que o salário normal.
+art.7.XVIII | licença maternidade gestante | É direito da trabalhadora licença à gestante, sem prejuízo do emprego e do salário, com duração de cento e vinte dias.
+art.7.XXX | diferença de salários critério de admissão sexo idade cor estado civil | É proibida diferença de salários, de funções e de critério de admissão por sexo, idade, cor ou estado civil.
+art.7.XXXI | trabalhador com deficiência discriminação salário admissão | É proibida discriminação de salário e de critérios de admissão do trabalhador com deficiência.
+art.7.XXXIII | trabalho menor adolescente noturno perigoso insalubre aprendiz idade | É proibido trabalho noturno, perigoso ou insalubre a menores de dezoito anos e qualquer trabalho a menores de dezesseis, salvo como aprendiz a partir dos quatorze.
+art.8.V | sindicato filiação obrigatória | Ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato.
+art.14.caput | voto sufrágio plebiscito referendo iniciativa popular eleições | A soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e por plebiscito, referendo e iniciativa popular.
+art.14.§9 | inelegibilidade lei complementar candidatura | Lei complementar estabelecerá outros casos de inelegibilidade e os prazos de sua cessação.
+art.18.caput | federação autonomia união estados municípios distrito federal | União, Estados, Distrito Federal e Municípios são autônomos, nos termos da Constituição.
+art.18.§4 | criação fusão desmembramento de municípios plebiscito | Criar, incorporar, fundir ou desmembrar Municípios exige lei estadual, no período fixado em lei complementar federal, estudos de viabilidade e plebiscito.
+art.19.I | igreja culto religioso estado laico subvenção aliança | É vedado aos entes federativos estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar seu funcionamento ou manter com eles aliança, ressalvada a colaboração de interesse público.
+art.19.III | distinção entre brasileiros preferência residentes moradores origem | É vedado aos entes federativos criar distinções entre brasileiros ou preferências entre si.
+art.21.VI | armas material bélico fiscalização | Compete à União autorizar e fiscalizar a produção e o comércio de material bélico.
+art.21.XI | telecomunicações serviços exploração internet telefonia | Compete à União explorar, diretamente ou por delegação, os serviços de telecomunicações.
+art.21.XII | energia elétrica radiodifusão transporte aéreo ferroviário | Compete à União explorar, diretamente ou por delegação, radiodifusão, energia elétrica, navegação aérea e transporte interestadual, entre outros.
+art.22.I | competência privativa direito civil penal comercial trabalho processual eleitoral agrário crime contrato | Só a União legisla sobre direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho.
+art.22.IV | competência privativa águas energia informática telecomunicações radiodifusão celular internet | Só a União legisla sobre águas, energia, informática, telecomunicações e radiodifusão.
+art.22.VII | competência privativa seguros crédito câmbio plano de saúde | Só a União legisla sobre política de crédito, câmbio, seguros e transferência de valores.
+art.22.XI | competência privativa trânsito transporte veículos habilitação multa | Só a União legisla sobre trânsito e transporte.
+art.22.XVI | competência privativa profissões emprego condições para o exercício | Só a União legisla sobre organização do sistema nacional de emprego e condições para o exercício de profissões.
+art.22.XX | competência privativa consórcios sorteios loteria bingo apostas | Só a União legisla sobre sistemas de consórcios e sorteios.
+art.22.XXI | competência privativa material bélico polícias militares bombeiros armas | Só a União edita normas gerais de organização, material bélico e garantias das polícias militares e dos corpos de bombeiros militares.
+art.22.XXIV | competência privativa diretrizes e bases da educação nacional currículo ensino | Só a União legisla sobre diretrizes e bases da educação nacional.
+art.22.XXVII | competência privativa normas gerais licitação contratação | Só a União edita normas gerais de licitação e contratação para todas as administrações públicas.
+art.22.XXIX | competência privativa propaganda comercial publicidade | Só a União legisla sobre propaganda comercial.
+art.22.XXXI | competência privativa atividade de inteligência EC 142 | Incluído pela EC 142/2026: só a União edita normas gerais sobre a atividade de inteligência.
+art.23.II | competência comum saúde assistência pública pessoas com deficiência | União, Estados, Distrito Federal e Municípios cuidam em comum da saúde, da assistência pública e da proteção das pessoas com deficiência.
+art.23.VI | competência comum meio ambiente poluição fauna flora florestas | Proteger o meio ambiente, combater a poluição e preservar florestas, fauna e flora é tarefa comum de todos os entes federativos.
+art.24.caput | competência concorrente tributário consumo meio ambiente educação saúde deficiência segurança pública polícias municipais EC 142 | União, Estados e Distrito Federal legislam concorrentemente sobre direito tributário, financeiro, consumo, meio ambiente, educação, saúde e proteção das pessoas com deficiência; a EC 142/2026 acrescentou segurança pública e polícias e guardas municipais.
+art.24.§1 | competência concorrente normas gerais união estados suplementar | Na competência concorrente, a União se limita a normas gerais, sem excluir a competência suplementar dos Estados.
+art.25.§1 | competência residual estados | São reservadas aos Estados as competências que a Constituição não lhes veda.
+art.25.§3 | região metropolitana lei complementar estadual | Regiões metropolitanas, aglomerações urbanas e microrregiões são instituídas por lei complementar estadual.
+art.30.I | município interesse local competência câmara municipal lei municipal | Compete aos Municípios legislar sobre assuntos de interesse local.
+art.30.II | município suplementar legislação federal estadual | Compete aos Municípios suplementar a legislação federal e a estadual no que couber.
+art.30.V | município serviços públicos transporte coletivo concessão permissão | Compete aos Municípios organizar e prestar os serviços públicos de interesse local, incluído o transporte coletivo.
+art.30.VIII | município ordenamento territorial uso do solo parcelamento zoneamento | Compete aos Municípios promover o ordenamento territorial e o controle do uso, do parcelamento e da ocupação do solo urbano.
+art.37.caput | administração pública legalidade impessoalidade moralidade publicidade eficiência | A administração pública obedece aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.
+art.37.II | concurso público cargo emprego investidura efetivação nomeação | A investidura em cargo ou emprego público depende de aprovação prévia em concurso, ressalvado o cargo em comissão de livre nomeação e exoneração.
+art.37.V | cargos em comissão direção chefia assessoramento | Funções de confiança e cargos em comissão destinam-se apenas a direção, chefia e assessoramento.
+art.37.IX | contratação temporária excepcional interesse público | A lei estabelecerá os casos de contratação por tempo determinado para necessidade temporária de excepcional interesse público.
+art.37.X | remuneração servidores lei específica revisão geral | A remuneração dos servidores só pode ser fixada ou alterada por lei específica, observada a iniciativa privativa em cada caso.
+art.37.XIII | vinculação equiparação remuneração servidores | É vedada a vinculação ou equiparação de quaisquer espécies remuneratórias no serviço público.
+art.37.XXI | licitação obras serviços compras alienações contratação | Obras, serviços, compras e alienações são contratados mediante licitação, ressalvados os casos previstos em lei.
+art.37.§1 | publicidade governamental promoção pessoal símbolos nomes | A publicidade oficial deve ser educativa, informativa ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal.
+art.60.§4 | cláusulas pétreas emenda abolir federação voto separação dos poderes direitos individuais | Não será deliberada proposta tendente a abolir a forma federativa, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais.
+art.61.caput | iniciativa das leis deputado senador comissão presidente tribunais cidadãos | A iniciativa das leis cabe a parlamentares e comissões, ao Presidente da República, ao STF, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos.
+art.61.§1.II | iniciativa privativa executivo criação de cargos servidores secretaria ministério órgão remuneração regime jurídico vereador deputado | São de iniciativa privativa do chefe do Executivo as leis sobre criação de cargos e aumento de remuneração na administração direta e autárquica, regime jurídico de servidores e criação ou extinção de ministérios e órgãos.
+art.63.caput | aumento de despesa emenda iniciativa exclusiva | Não se admite aumento de despesa nos projetos de iniciativa exclusiva do Executivo, ressalvadas as emendas às leis orçamentárias.
+art.69.caput | lei complementar maioria absoluta quórum | As leis complementares são aprovadas por maioria absoluta.
+art.84.IV | regulamentar decreto regulamento sancionar presidente prefeito governador | Cabe privativamente ao chefe do Executivo sancionar e publicar as leis e expedir decretos e regulamentos para sua fiel execução.
+art.84.VI | organização funcionamento da administração decreto | Cabe ao chefe do Executivo dispor, por decreto, sobre organização e funcionamento da administração, sem aumento de despesa nem criação ou extinção de órgãos.
+art.93.caput | magistratura estatuto lei complementar juízes | Lei complementar de iniciativa do STF disporá sobre o Estatuto da Magistratura.
+art.144.caput | segurança pública polícia civil militar federal penal municipal bombeiros EC 142 | A segurança pública é dever do Estado e responsabilidade de todos, exercida pelos órgãos policiais listados, que passaram a incluir as polícias municipais com a EC 142/2026.
+art.144.§8 | guarda municipal bens serviços instalações | Os Municípios podem constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações.
+art.144.§8-A | polícia municipal guarda policiamento ostensivo comunitário EC 142 | Incluído pela EC 142/2026: Municípios podem criar polícia municipal de natureza civil, em carreira, com acreditação do conselho estadual, capacidade financeira própria e formação conforme parâmetros nacionais.
+art.145.II | taxa poder de polícia serviço público específico divisível | Taxas só podem ser cobradas pelo exercício do poder de polícia ou por serviços públicos específicos e divisíveis.
+art.146.caput | normas gerais tributárias lei complementar conflito de competência limitações ao poder de tributar | Cabe à lei complementar dispor sobre conflitos de competência, limitações ao poder de tributar e normas gerais de legislação tributária.
+art.148.caput | empréstimo compulsório lei complementar | A União só pode instituir empréstimos compulsórios por lei complementar.
+art.149-A.caput | contribuição iluminação pública município monitoramento | Municípios e Distrito Federal podem instituir contribuição para custear e expandir a iluminação pública e sistemas de monitoramento para segurança.
+art.150.I | legalidade tributária aumentar exigir tributo lei | É vedado exigir ou aumentar tributo sem lei que o estabeleça.
+art.150.II | isonomia tributária contribuintes tratamento desigual | É vedado instituir tratamento desigual entre contribuintes em situação equivalente.
+art.150.III | anterioridade anual noventena irretroatividade tributo exercício financeiro publicação | É vedado cobrar tributo sobre fatos anteriores à lei, no mesmo exercício financeiro da publicação ou antes de noventa dias dela, ressalvadas as exceções do § 1º.
+art.150.IV | confisco tributo efeito | É vedado utilizar tributo com efeito de confisco.
+art.150.VI | imunidade tributária templos partidos sindicatos livros jornais imposto patrimônio | É vedado instituir impostos sobre patrimônio, renda ou serviços de outros entes, entidades religiosas e templos, partidos, sindicatos, entidades educacionais e assistenciais sem fins lucrativos, livros, jornais e periódicos.
+art.150.§6 | isenção subsídio redução anistia remissão lei específica | Subsídio, isenção, redução de base de cálculo, anistia ou remissão de tributos só podem ser concedidos por lei específica.
+art.153.VII | imposto sobre grandes fortunas lei complementar | A União pode instituir imposto sobre grandes fortunas nos termos de lei complementar.
+art.154.I | novos impostos competência residual lei complementar união | Só a União, por lei complementar, pode criar impostos não previstos, desde que não cumulativos e com fato gerador e base de cálculo próprios.
+art.156.caput | impostos municipais iptu itbi iss propriedade urbana | Compete aos Municípios instituir impostos sobre propriedade predial e territorial urbana, transmissão onerosa de imóveis e serviços.
+art.164-B.caput | sustentabilidade orçamentária impacto despesa obrigatória renúncia de receita compensação EC 143 | Incluído pela EC 143/2026: os Poderes devem preservar a sustentabilidade orçamentária, com estimativa de impacto e compensação para novas despesas obrigatórias e renúncias de receita.
+art.165.caput | orçamento plano plurianual diretrizes orçamentárias iniciativa executivo | Leis de iniciativa do Executivo estabelecem o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais.
+art.167.I | programas projetos lei orçamentária início | É vedado iniciar programas ou projetos não incluídos na lei orçamentária anual.
+art.167.IV | vinculação receita de impostos fundo órgão despesa | É vedado vincular receita de impostos a órgão, fundo ou despesa, ressalvadas as exceções constitucionais, como saúde e ensino.
+art.170.caput | ordem econômica livre iniciativa concorrência trabalho consumidor propriedade privada | A ordem econômica funda-se na valorização do trabalho e na livre iniciativa, observados princípios como propriedade privada, livre concorrência e defesa do consumidor.
+art.170.§único | atividade econômica livre exercício autorização estabelecimento comércio empresa | É livre o exercício de qualquer atividade econômica, independentemente de autorização, salvo nos casos previstos em lei.
+art.182.caput | política urbana plano diretor cidade função social | A política de desenvolvimento urbano é executada pelo Município para ordenar as funções sociais da cidade, com base no plano diretor.
+art.192.caput | sistema financeiro nacional lei complementar bancos | O sistema financeiro nacional é regulado por leis complementares.
+art.195.§5 | benefício seguridade social fonte de custeio total | Nenhum benefício ou serviço da seguridade social pode ser criado, majorado ou estendido sem a fonte de custeio total.
+art.196.caput | saúde direito de todos dever do estado políticas sociais prevenção sus | A saúde é direito de todos e dever do Estado, garantida por políticas que reduzam o risco de doença e por acesso universal e igualitário.
+art.203.caput | assistência social deficiência idoso família benefício | A assistência social será prestada a quem dela necessitar, independentemente de contribuição, com proteção à família, à infância, à velhice e às pessoas com deficiência.
+art.205.caput | educação direito escola ensino cidadania | A educação é direito de todos e dever do Estado e da família, com a colaboração da sociedade.
+art.206.caput | ensino liberdade de aprender ensinar pluralismo ideias pedagógicas gratuidade professores | O ensino segue princípios como igualdade de acesso, liberdade de aprender e ensinar, pluralismo de ideias e gratuidade do ensino público.
+art.208.caput | educação inclusiva atendimento especializado deficiência educação básica creche | O Estado garante educação básica obrigatória e gratuita, atendimento especializado às pessoas com deficiência e educação infantil.
+art.215.caput | cultura patrimônio cultural manifestações | O Estado garante o exercício dos direitos culturais e apoia a valorização das manifestações culturais.
+art.217.caput | desporto esporte lazer práticas desportivas | É dever do Estado fomentar práticas desportivas formais e não formais.
+art.220.caput | comunicação social imprensa manifestação censura informação restrição | A manifestação do pensamento e a informação, sob qualquer forma, não sofrerão restrição, observada a Constituição.
+art.220.§2 | censura política ideológica artística | É vedada toda censura de natureza política, ideológica e artística.
+art.220.§6 | publicação veículo impresso licença autoridade jornal | A publicação de veículo impresso independe de licença de autoridade.
+art.225.caput | meio ambiente equilibrado ecológico animais crueldade resíduos reciclagem sustentável | Todos têm direito ao meio ambiente ecologicamente equilibrado, com dever do poder público e da coletividade de defendê-lo.
+art.226.caput | família casamento união estável violência doméstica planejamento familiar | A família tem especial proteção do Estado, que cria mecanismos para coibir a violência em suas relações.
+art.227.caput | criança adolescente jovem prioridade absoluta proteção | É dever da família, da sociedade e do Estado assegurar com absoluta prioridade os direitos da criança, do adolescente e do jovem.
+art.227.§2 | acessibilidade logradouros edifícios transporte coletivo deficiência | A lei disporá sobre normas de construção de logradouros, edifícios e veículos de transporte coletivo que garantam acesso às pessoas com deficiência.
+art.230.caput | idoso pessoa idosa amparo transporte gratuito | Família, sociedade e Estado têm o dever de amparar as pessoas idosas.
+art.243.caput | expropriação drogas trabalho escravo confisco | Propriedades com cultura ilegal de plantas psicotrópicas ou exploração de trabalho escravo são expropriadas sem indenização.
+adct.113 | estimativa de impacto orçamentário financeiro proposição despesa obrigatória renúncia de receita | A proposição legislativa que crie ou altere despesa obrigatória ou renúncia de receita deve vir acompanhada de estimativa do seu impacto orçamentário e financeiro.

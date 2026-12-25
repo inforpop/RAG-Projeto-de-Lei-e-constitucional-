@@ -1,0 +1,13 @@
+[Unit]
+Description=RAG Projeto de Lei
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/var/www/rag-projeto-de-lei
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/var/www/rag-projeto-de-lei/.venv/bin/gunicorn app:app -b 127.0.0.1:8021 --workers 2 --timeout 120
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
